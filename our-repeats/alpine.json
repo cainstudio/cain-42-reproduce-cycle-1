@@ -1,0 +1,64 @@
+{
+ "original": {
+  "known kinds": {
+   "tasks": 400,
+   "parent": 0.866804,
+   "child": 1.070863,
+   "gain": 0.204058,
+   "low": 0.118404,
+   "high": 0.289712,
+   "better": 240,
+   "worse": 130
+  },
+  "packing": {
+   "tasks": 150,
+   "parent": 0.000682,
+   "child": -0.006394,
+   "gain": -0.007075,
+   "low": -0.022418,
+   "high": 0.008267,
+   "better": 1,
+   "worse": 2
+  }
+ },
+ "environment": {
+  "python": "3.12.16",
+  "gcc": "gcc (Alpine 15.2.0) 15.2.0",
+  "libc": " ",
+  "system": "Alpine Linux v3.25",
+  "kernel": "7.0.0-44-generic",
+  "cpu": "Intel Xeon Processor (Skylake, IBRS)"
+ },
+ "started": "2026-12-28T22:57:06Z",
+ "seconds": 46,
+ "status": "STATISTICAL_REPRODUCTION",
+ "same bytes": {
+  "record.jsonl": false,
+  "judge.jsonl": false
+ },
+ "exam rows different": 118,
+ "same child": true,
+ "again": {
+  "known kinds": {
+   "tasks": 400,
+   "parent": 0.865011,
+   "child": 1.072318,
+   "gain": 0.207307,
+   "low": 0.121279,
+   "high": 0.293334,
+   "better": 240,
+   "worse": 129
+  },
+  "packing": {
+   "tasks": 150,
+   "parent": 0.000682,
+   "child": -0.006394,
+   "gain": -0.007075,
+   "low": -0.022418,
+   "high": 0.008267,
+   "better": 1,
+   "worse": 2
+  }
+ },
+ "problems": []
+}

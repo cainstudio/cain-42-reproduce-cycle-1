@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "problems": [],
+ "sets": {
+  "known kinds": {
+   "tasks": 400,
+   "parent": 0.866804,
+   "child": 1.070863,
+   "gain": 0.204058,
+   "low": 0.118404,
+   "high": 0.289712,
+   "better": 240,
+   "worse": 130
+  },
+  "packing": {
+   "tasks": 150,
+   "parent": 0.000682,
+   "child": -0.006394,
+   "gain": -0.007075,
+   "low": -0.022418,
+   "high": 0.008267,
+   "better": 1,
+   "worse": 2
+  }
+ },
+ "candidates": 60,
+ "largest score difference": 4.39648317751562e-14,
+ "child": "5525278a2bb7b410f4222aa7beb2fb5792484a0b77e0ff682016ee24a215ab81"
+}

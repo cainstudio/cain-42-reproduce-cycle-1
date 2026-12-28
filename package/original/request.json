@@ -1,0 +1,112 @@
+{
+ "question": "Is the evolved search policy better than its parent on fresh tasks?",
+ "parent": {
+  "name": "original policy",
+  "sha256": "b5bffc54235baeb5d8e420678c667d68431314a9da0cc59701160f3f5f010186",
+  "policy": {
+   "subtree": 1.0,
+   "point": 1.0,
+   "constant": 1.0,
+   "grow": 1.0,
+   "shrink": 1.0,
+   "cross": 1.0,
+   "call": 1.0,
+   "number": 0.25,
+   "depth": 3.0,
+   "sigma": 0.5,
+   "steps": 1.0,
+   "late": 0.0,
+   "credit": 0.0,
+   "press": 2.0,
+   "elite": 0.0,
+   "sizes": 2.0,
+   "shapes": 8.0,
+   "stop": 20.0,
+   "moves": []
+  }
+ },
+ "config": {
+  "version": 1,
+  "seed": 1001,
+  "agent": "3759a05427b1fce585597dccbce9b58f64df74ab054cde4cf428efbdcea6e6a9",
+  "harness": "original",
+  "algorithm": "select",
+  "proposer": {
+   "scope": "population",
+   "step": 0.6,
+   "count": 3
+  },
+  "evaluator": {
+   "families": [
+    "sums",
+    "ratios",
+    "waves",
+    "corners"
+   ],
+   "tasks": 96,
+   "repeat": "same tasks"
+  },
+  "selector": "best training score",
+  "updater": "replace parent",
+  "memory": "none",
+  "benchmark": {
+   "sets": {
+    "known": [
+     "sums",
+     "ratios",
+     "waves",
+     "corners"
+    ]
+   },
+   "tasks": 2
+  },
+  "verifier": "replay",
+  "resources": {
+   "units": 11658240
+  },
+  "recorder": "hash chain"
+ },
+ "judge": {
+  "units": 2000,
+  "limit": 2200000,
+  "sets": {
+   "known kinds": {
+    "families": [
+     "sums",
+     "ratios",
+     "waves",
+     "corners"
+    ],
+    "tasks": 400
+   },
+   "packing": {
+    "families": [
+     "packing, weibull",
+     "packing, uniform",
+     "packing, skewed"
+    ],
+    "tasks": 150
+   }
+  }
+ },
+ "rule": {
+  "must gain on": "known kinds",
+  "low above": 0.0,
+  "never clearly worse on": [
+   "packing"
+  ]
+ },
+ "limits": {
+  "seconds": 1800,
+  "memory": 2000000000
+ },
+ "programs": {
+  "engine.py": "e3b68d035cf10e753f8b52fdbc7ca6a7878a0efa3ed4950a47ef2f21bf241bcb",
+  "worker.py": "3ebe95a8f1039a525bf1cb468bf601a06e939938cb809d3ca04f7850c14712d6",
+  "checker.py": "09117b1a27f1f32b107b37340e76584922a757a2f3ae55f447b6df193fd33e83",
+  "cycle.py": "bab30f0ca19c00a434351b4b5fb013f9fa82176cc0ff64c0ba03caf104087b7a",
+  "core.py": "5e6c0b6ee114495138a8fcfceee239de781b5da282028124fc5acbdf7a73945d",
+  "form.c": "26eb579db6a8be46f96bc63c45a7d94022fa17525986007a98c33a8bffe82eb6"
+ },
+ "kind": "exploratory"
+}
