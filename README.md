@@ -1,5 +1,5 @@
 # Repeat this CAIN-42 experiment yourself
-**The claim:** in one governed research cycle on 28 December 2026, an evolved search policy found better formulas than its parent on 400 fresh tasks: gain **+0.204**, 95% interval +0.118 to +0.290. On 150 packing tasks, a different kind of problem, it gained nothing.
+**The claim:** in one governed research cycle on 28 December 2026, an evolved search policy found better formulas than its parent on 400 fresh tasks: gain **+0.204**, 95% interval +0.118 to +0.290. On 150 packing tasks, a different kind of problem, it gained nothing. **Correction, 28 December 2026:** that packing test could not have shown a gain, because its search budget was too small for any policy we tested to score; it is no evidence for or against transfer.
 
 **What it is not:** one run, exploratory, on small tasks we made ourselves, without a language model. It shows first-order improvement only. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. **Independent external replications: 0.** Yours could be the first, whatever it shows.
 
