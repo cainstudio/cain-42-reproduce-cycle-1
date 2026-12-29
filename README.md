@@ -31,4 +31,4 @@ Open an issue with `result.json` and one line about yourself and any connection 
 - The exam tasks were drawn after the new policy was fixed. The decision rule was fixed before the start.
 - SHA-256 of `package/SHA256SUMS`: `0ab50c482c09054a61789c6831c3c2e559a2f3af88294febc90bac1429989c17`. It finds damage; it does not prove who made the files.
 - The checker shares no code with the search programs, but the same project wrote both.
-- You may download and run these files to check or repeat this experiment. No licence for other uses has been chosen yet.
+- Licence: [Apache License 2.0](LICENSE); the [NOTICE](NOTICE) names what is not covered.
